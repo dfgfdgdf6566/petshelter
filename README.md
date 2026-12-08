@@ -17,3 +17,7 @@ git clone https://github.com/user/team-project.git
 cd team-project
 pip install -r requirements.txt
 python app.py
+
+
+
+Изменила
